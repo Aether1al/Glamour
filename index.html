@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour - Магазин косметики</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <header>
+        <h1>Glamour</h1>
+        <p>Ваш магазин профессиональной косметики</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#products">Товары</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="#contact">Контакты</a></li>
+            <li><a href="https://www.vk.com" target="_blank">ВКонтакте</a></li>
+        </ul>
+    </nav>
+    <div class="billboard">
+        <div class="billboard-slides">
+            <div class="billboard-slide active">
+                <img src="firstad.webp" alt="Скидка 20% на всё">
+                <div class="slide-text">Весенная акция</div>
+            </div>
+            <div class="billboard-slide">
+                <img src="second.avif" alt="Новинки сезона">
+                <div class="slide-text">Новинки весенней коллекции</div>
+            </div>
+            <div class="billboard-slide">
+                <img src="thirdad.jpg" alt="Подарки за покупку">
+                <div class="slide-text">Бесплатный набор при заказе от 5000₽</div>
+            </div>
+        </div>
+        <button class="billboard-prev">❮</button>
+        <button class="billboard-next">❯</button>
+    </div>
+
+    <div class="container" id="home">
+        <h2>Добро пожаловать в Glamour!</h2>
+        <p>Мы предлагаем лучшую косметику от ведущих мировых брендов по доступным ценам.</p>
+        
+        <div class="product-grid" id="products">
+            <div class="product-card">
+                <img src="pomada.webp" alt="Помада" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Помада "Нежность"</h3>
+                    <p class="product-price">799 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Помада "Нежность"')">В корзину</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="blesk.webp" alt="Блеск для губ" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Блеск для губ</h3>
+                    <p class="product-price">499 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Блеск для губ')">В корзину</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="tysh.webp" alt="Тушь для ресниц" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Тушь для ресниц</h3>
+                    <p class="product-price">1 299 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Тушь для ресниц')">В корзину</a>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="teni.webp" alt="Тени для век" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Тени для век</h3>
+                    <p class="product-price">1 599 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Тени для век')">В корзину</a>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <img src="cremnight.webp" alt="Ночной крем" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Ночной крем</h3>
+                    <p class="product-price">2 499 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Ночной крем')">В корзину</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="cremhands.webp" alt="Крем для рук" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Крем для рук</h3>
+                    <p class="product-price">1 499 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Крем для рук')">В корзину</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="cremface.webp" alt="Крем для лица" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Крем для лица</h3>
+                    <p class="product-price">3 199 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Крем для лица')">В корзину</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="syvoritka.webp" alt="Сыворотка для лица" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Сыворотка для лица</h3>
+                    <p class="product-price">599 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Сыворотка для лица')">В корзину</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="tonalka.webp" alt="Тональный крем" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Тональный крем</h3>
+                    <p class="product-price">2 799 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Тональный крем')">В корзину</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="pydra.webp" alt="Пудра" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Пудра</h3>
+                    <p class="product-price">1 299 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Пудра')">В корзину</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="highligter.webp" alt="Хайлайтер" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Хайлайтер</h3>
+                    <p class="product-price">1 199 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Хайлайтер')">В корзину</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="rymyana.webp" alt="Румяна" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Румяна</h3>
+                    <p class="product-price">899 руб.</p>
+                    <a href="#" class="btn" onclick="addToCart('Румяна')">В корзину</a>
+                </div>
+            </div>
+        </div>
+        
+        <h2>Наши преимущества</h2>
+        <table>
+            <tr>
+                <th>Преимущество</th>
+                <th>Описание</th>
+            </tr>
+            <tr>
+                <td>Качество</td>
+                <td>Только оригинальная продукция от официальных поставщиков</td>
+            </tr>
+            <tr>
+                <td>Цены</td>
+                <td>Доступные цены и регулярные скидки</td>
+            </tr>
+            <tr>
+                <td>Ассортимент</td>
+                <td>Более 1000 товаров в каталоге</td>
+            </tr>
+            <tr>
+                <td>Доставка</td>
+                <td>Быстрая доставка по всему городу</td>
+            </tr>
+        </table>
+        
+        <div class="newsletter">
+            <h3>Подпишитесь на нашу рассылку</h3>
+            <p>Получайте информацию о новых поступлениях и специальных предложениях</p>
+            <input type="email" id="email-input" placeholder="Ваш email">
+            <button class="btn" onclick="subscribe()">Подписаться</button>
+        </div>
+    </div>
+    
+    <!-- <div class="special-offer" id="special-offer">
+        Специальное предложение! Скидка 15% на первый заказ!
+    </div> -->
+    
+    <footer id="contact">
+        <p> 2025 Glamour - Магазин косметики. Все права защищены.</p>
+        <p><a href="privacy.html" target="_blank">Политика конфиденциальности</a></p>
+    </footer>
+    
+    
+</body>
+</html>
